@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "ff71d36262d2300e",
+    "type": "split",
+    "children": [
+      {
+        "id": "e09286fb66b12402",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37b3146a64c764c8",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "rabu/Dr. Sugiyarti/flow m1.canvas",
+                "viewState": {
+                  "x": 579.476921539881,
+                  "y": 1916.4929427700074,
+                  "zoom": -1.0000000238833229
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "flow m1"
+            }
+          },
+          {
+            "id": "9e7e064374498e58",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "rabu/Hairul Umam/FLOW m1.canvas",
+                "viewState": {
+                  "x": 541,
+                  "y": 32,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "FLOW m1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a726c6ddd29400cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "a9354f13148efdc6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86c250b5040dca69",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e7cd577ec30392bc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#rps",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c5d2f28726cf53ae",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "30c9d3bead1499cc",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab464172fe75b293",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d8fe250d47b1b22",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "math and entrepreneur.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for math and entrepreneur"
+            }
+          },
+          {
+            "id": "3f7c6547318272d6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "math and entrepreneur.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from math and entrepreneur"
+            }
+          },
+          {
+            "id": "118c014ca55f4335",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f000dc5216f6ffd4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "math and entrepreneur.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of math and entrepreneur"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "37b3146a64c764c8",
+  "lastOpenFiles": [
+    "rabu/Dr. Sugiyarti/flow m3 video",
+    "rabu/Dr. Sugiyarti/entrepreneur.md",
+    "rabu/Hairul Umam/halama 5 tugas jelaskan.md",
+    "rabu/Hairul Umam/FLOW m1.canvas",
+    "rabu/tugas math and entrepreneur -- rabu.canvas",
+    "rabu/Dr. Sugiyarti/flow m1.canvas",
+    "rabu/Dr. Sugiyarti",
+    "kamis/hendri karisma ( basic programs.md",
+    "rabu/Hairul Umam",
+    "rabu",
+    "Welcome.md",
+    "welcome to error/erro deploy by vercel.md",
+    "welcome to error/error on local.md",
+    "kamis",
+    "welcome to error",
+    "KEWIRAUSAHAAn & Bisnis-20251001T112154Z-1-001.zip"
+  ]
+}

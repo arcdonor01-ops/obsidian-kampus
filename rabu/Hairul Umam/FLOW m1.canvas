@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"611dcee498b49db9","type":"file","file":"rabu/Hairul Umam/halama 5 tugas jelaskan.md","x":-224,"y":-198,"width":400,"height":400},
+		{"id":"02faf81e4dc96325","type":"text","text":"# variabel :\n#### adalah simbol atau huruf yang digunakan untuk **mewakili nilai yang bisa berubah**. Variabel bisa mengambil nilai apa pun dari suatu himpunan atau rentang nilai tertentu","x":-1172,"y":500,"width":358,"height":280},
+		{"id":"5c63b32e57831dd2","type":"text","text":"Variabel Dependen","x":-834,"y":884,"width":250,"height":60},
+		{"id":"41051480b84ab14f","type":"text","text":"Variabel Independen","x":-1374,"y":884,"width":250,"height":60},
+		{"id":"4212f1745ddd7e59","type":"text","text":"Dalam fungsi f(x)=x2f(x) = x^2f(x)=x2, xxx adalah **variabel independen** yang kita pilih","x":-1934,"y":944,"width":380,"height":140},
+		{"id":"6155ffe6e0444c26","type":"text","text":"Dalam fungsi f(x)=x2f(x) = x^2f(x)=x2, f(x)f(x)f(x) atau yyy adalah **variabel dependen** yang nilainya tergantung pada nilai xxx.","x":-474,"y":1020,"width":450,"height":120},
+		{"id":"2ee935160984b115","type":"text","text":"#### **Contoh Variabel**:\n\n- Dalam fungsi **f(x)=x+5f(x) = x + 5f(x)=x+5**, xxx adalah variabel yang kita tentukan (variabel independen), dan f(x)f(x)f(x) adalah output yang bergantung pada nilai xxx (variabel dependen).\n    \n- **xxx** bisa mewakili waktu, suhu, atau jarak dalam berbagai aplikasi matematika.","x":-1213,"y":1140,"width":440,"height":249},
+		{"id":"c1c09f9cc3681074","type":"text","text":"Variabel Dependen","x":1206,"y":950,"width":250,"height":60},
+		{"id":"224e32b0ca3929d1","type":"text","text":"Variabel Independen","x":666,"y":950,"width":250,"height":60},
+		{"id":"460d894cc5d692d2","type":"text","text":"Dalam fungsi f(x)=x2f(x) = x^2f(x)=x2, xxx adalah **variabel independen** yang kita pilih","x":106,"y":1010,"width":380,"height":140},
+		{"id":"5b14770a10fb4435","type":"text","text":"Dalam fungsi f(x)=x2f(x) = x^2f(x)=x2, f(x)f(x)f(x) atau yyy adalah **variabel dependen** yang nilainya tergantung pada nilai xxx.","x":1566,"y":1086,"width":450,"height":120},
+		{"id":"b3676d8107126a39","type":"text","text":"#### **Contoh Variabel**:\n\n- Dalam fungsi **f(x)=x+5f(x) = x + 5f(x)=x+5**, xxx adalah variabel yang kita tentukan (variabel independen), dan f(x)f(x)f(x) adalah output yang bergantung pada nilai xxx (variabel dependen).\n    \n- **xxx** bisa mewakili waktu, suhu, atau jarak dalam berbagai aplikasi matematika.","x":827,"y":1206,"width":440,"height":249},
+		{"id":"124152f69a15dee7","type":"text","text":"# Fungsi :\n#### **fungsi** adalah hubungan atau aturan yang menghubungkan setiap elemen dalam satu himpunan (disebut **domain**) dengan tepat satu elemen dalam himpunan lain (disebut **kodomain**). Fungsi biasanya digunakan untuk menggambarkan bagaimana suatu **input** menghasilkan suatu **output**.","x":777,"y":400,"width":540,"height":426},
+		{"id":"b5b1a05ef92552ab","x":416,"y":2,"width":250,"height":60,"type":"text","text":"#HairulUmam "}
+	],
+	"edges":[
+		{"id":"cb68841f7ab98950","fromNode":"02faf81e4dc96325","fromSide":"bottom","toNode":"41051480b84ab14f","toSide":"top"},
+		{"id":"eb91ef32d0fb59f5","fromNode":"02faf81e4dc96325","fromSide":"bottom","toNode":"5c63b32e57831dd2","toSide":"top"},
+		{"id":"d52f9d65223bb34d","fromNode":"5c63b32e57831dd2","fromSide":"bottom","toNode":"2ee935160984b115","toSide":"top"},
+		{"id":"102e44bd6c5eab5f","fromNode":"6155ffe6e0444c26","fromSide":"left","toNode":"5c63b32e57831dd2","toSide":"right"},
+		{"id":"8856d5dd1dfcd30a","fromNode":"41051480b84ab14f","fromSide":"bottom","toNode":"2ee935160984b115","toSide":"top"},
+		{"id":"f992a35f0cdc42ce","fromNode":"4212f1745ddd7e59","fromSide":"right","toNode":"41051480b84ab14f","toSide":"left"},
+		{"id":"d737af4294112f80","fromNode":"c1c09f9cc3681074","fromSide":"bottom","toNode":"b3676d8107126a39","toSide":"top"},
+		{"id":"1c34af6ec3195f25","fromNode":"124152f69a15dee7","fromSide":"bottom","toNode":"c1c09f9cc3681074","toSide":"top"},
+		{"id":"e06e281a3c9c253d","fromNode":"5b14770a10fb4435","fromSide":"left","toNode":"c1c09f9cc3681074","toSide":"right"},
+		{"id":"28ce8a1eb0b13f88","fromNode":"224e32b0ca3929d1","fromSide":"bottom","toNode":"b3676d8107126a39","toSide":"top"},
+		{"id":"a3c54a039e3bfa4d","fromNode":"124152f69a15dee7","fromSide":"bottom","toNode":"224e32b0ca3929d1","toSide":"top"},
+		{"id":"771f43897e0ba4b1","fromNode":"460d894cc5d692d2","fromSide":"right","toNode":"224e32b0ca3929d1","toSide":"left"}
+	]
+}
