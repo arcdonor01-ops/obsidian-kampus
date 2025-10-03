@@ -1,0 +1,2 @@
+# obsidian-kampus
+just syncs 
